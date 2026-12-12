@@ -4,6 +4,6 @@ Common Lisp CFFI wrapper around the DuckDB C API
 
 |---------+-----------------------------------------------|
 | source  | git:https://github.com/ak-coram/cl-duckdb.git |
-| commit  | 05da32d                                       |
+| commit  | 1c9a5a4                                       |
 | systems | duckdb                                        |
 |---------+-----------------------------------------------|
